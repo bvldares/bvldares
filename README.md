@@ -13,4 +13,3 @@
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/github%20copilot-%23121011.svg?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/bvldares?theme=dark&font=Nunito&ext=contest)
